@@ -1,0 +1,249 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+\usepackage[margin=1.4cm]{geometry}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.15in}
+ \addtolength{\textwidth}{0.3in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{0pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}\vspace{0pt}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Large \scshape Karol Bieżuński} \\[2mm]
+    \footnotesize \raisebox{-0.1\height}
+    \faPhone\ \underline{+48 607-641-608} ~ 
+    {\faEnvelope\  \underline{karol.biezunski20@gmail.com}} ~ 
+    {\faLinkedin\ \underline{\href{https://www.linkedin.com/in/karol-bieżuński-7a92413b5/}{linkedin.com/in/karol-biezunski}}  ~
+    {\faGithub\ \underline{\href{https://github.com/delux444}{github.com/delux444}} ~
+    \vspace{-8pt}
+\end{center}
+
+ %-----------EDUCATION-----------
+\section{Education} \\[1mm]
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Silesian University of Technology}{Expected Graduation: February 2027}
+      {Bachelor of Engineering in Computer Science | Minor Mobile and Industrial CS
+      }{Gliwice}
+  \resumeSubHeadingListEnd
+    \resumeItemListStart
+        \resumeItem {Courses: Software Engineering Practice, Biologically Inspired AI Methods, Operating Systems, Computer Architecture, Embedded and Microprocessor Systems, Databases and Enterprise Applications, Algorithms and Data Structures}
+    \resumeItemListEnd
+    \vspace{-12pt}
+%-----------Experience---------------
+\section{Work Experience}
+    \resumeSubHeadingListStart
+                \resumeSubheading{Elanders Polska Sp. z o.o}{Aug 2024 -- Sep 2024}{Production Worker}{Płońsk} 
+                \resumeItemListStart
+                    \resumeItem{Assisted in daily production tasks to meet scheduled orders}
+                    \resumeItem{Prepared materials and monitored equipment to \textbf{ensure smooth workflow}}
+                    \resumeItem{Maintained a \textbf{clean and safe work environment} according to company standards}
+                    \resumeItem{Collaborated with team members to complete production tasks efficiently}
+                    \resumeItemListEnd
+            \resumeSubheading{McDonald’s\textsuperscript{\textregistered} KH Group Sp. z o.o}{Jun 2023 -- Aug 2023}{Crew Member}{Płońsk} 
+                \resumeItemListStart
+                    \resumeItem{Provided \textbf{friendly and efficient} customer service, handling orders and payments in a fast-paced environment}
+                    \resumeItem{Assisted in food preparation, \textbf{ensuring quality and hygiene standards} were met}
+                    \resumeItem{\textbf{Maintained cleanliness} of the restaurant and workstations according to company policies}
+                    \resumeItem{Collaborated with team members to \textbf{meet service goals} and \textbf{support smooth daily operations}}
+                    \resumeItemListEnd
+    \resumeSubHeadingListEnd
+    \vspace{-12pt}
+
+%-----------EXTRACURRICULAR ACTIVITY-----------
+\section{Extracurricular Activity}
+    \resumeSubHeadingListStart
+        \resumeSubheading
+          {High Flyers Academic Science Club}{Apr 2026 -- Present}
+          {Active Member -- UAV Research and Development}{Gliwice}
+          \resumeItemListStart
+            \resumeItem{Contributed to the \textbf{Droneball} project (\emph{\href{https://github.com/High-Flyers/Droneball}{Source Code}}), focusing on designing and developing programmable indoor drones tailored for educational purposes.}
+            \resumeItem{Implemented a block-based visual programming environment utilizing \textbf{Google Blockly}, allowing kids to control drones using code-block logic similarly to Scratch.}
+            \resumeItem{Developed backend integration scripts using \textbf{Python} to translate visual blocks into executable automated flight commands and trajectories.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+    \vspace{-12pt}
+
+%-----------PROJECTS-----------
+\section{Projects} 
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+            {\textbf{{TerraEye: Interactive Geospatial Analysis Platform}} $|$ \emph{{}\href{https://huggingface.co/spaces/ibm-esa-geospatial/challenge/discussions/19}{Source Code} $|$ \href{https://mc.manuscriptcentral.com/grsl} {Article}}}{Python $|$ PyTorch $|$ Hugging Face}
+            \\[5mm]
+            \resumeItemListStart
+                \resumeItem{Created an interactive online platform utilizing \textbf{TerraMind Foundation Models} to automate land-cover segmentation from \textbf{Sentinel-2 multispectral images}}
+                \resumeItem{Enhanced segmentation mask accuracy through sequential post-processing pipelines using thresholded \textbf{spectral & vegetation indices}}
+                \resumeItem{Provided a comparative framework to analyze consistency between compressed and large AI models, aiding optimization for \textbf{hardware-constrained edge devices}}
+            \resumeItemListEnd
+ \vspace{-20pt}
+    \resumeProjectHeading
+            {\textbf{{Cloth Simulation}} $|$ \emph{{}\href{https://github.com/delux444/Cloth-Simulation}{Source Code}}}{C++ $|$ Assembly x86 $|$ SFML}
+            \\[5mm]
+          \resumeItemListStart
+            \resumeItem{Developed 2D cloth simulation using \textbf{Verlet Integration} for realistic \textbf{fabric dynamics}}
+            \resumeItem{Implemented \textbf{multithreading;} compared \textbf{C} and \textbf{x86 Assembly SIMD vectorized instructions} for performance}
+            \resumeItem{Interactive interface to adjust cloth properties and observe real-time responses}
+          \resumeItemListEnd
+ \vspace{-20pt}
+ \resumeProjectHeading
+            {\textbf{{ESP32 Digital Clock}} $|$ \emph{\href{https://github.com/delux444/Zegar-cyfrowy}{Source Code}}}{C$|$ HTML5 $|$ CSS}
+            \\[5mm]
+          \resumeItemListStart
+            \resumeItem{Developed a \textbf{fully functional digital clock} with \textbf{real-time time display and user interface}}
+            \resumeItem{Implemented features including \textbf{alarm and customizable display}}
+            \resumeItem{Applied \textbf{event-driven programming} and GUI design principles to create an interactive and user-friendly interface}
+            \resumeItem{Structured \textbf{code modularly} for easy maintenance and future feature expansion}
+          \resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-12pt}
+%-----------COURSES-----------
+\section{Certifications \& Courses}
+\vspace{-5pt}
+\resumeSubHeadingListStart
+    \resumeProjectHeading
+            {\textbf{{Securitum - IPv6 security}} \emph{{}}}{May 2026}
+            \vspace{-25pt}
+    \resumeProjectHeading
+            {\textbf{{Expert Cybersecurity Training Center – Linux System Security}} \emph{{}}}{Jan 2025}
+            \vspace{-25pt}
+    \resumeProjectHeading
+            {\textbf{{Expert Cybersecurity Training Center – Windows System Security}} \emph{{}}}{Dec 2024}
+            \vspace{-25pt}
+    \resumeProjectHeading
+            {\textbf{{Expert Cybersecurity Training Center – Security Academy}} \emph{{}}}{Nov 2024}
+            \vspace{-25pt}
+    \resumeProjectHeading
+            {\textbf{{Hexarcana \& Securitum – Files Through Hacker’s Eyes}} \emph{{}}}{Aug 2024}
+            \vspace{-25pt}
+    \resumeProjectHeading
+            {\textbf{{Securitum – Secrets of (In)Security of TPM}} \emph{{}}}{Aug 2024}
+            \vspace{-25pt}
+    \resumeProjectHeading
+            {\textbf{{Warsaw University of Technology – “Coding Master”}} \emph{{}}}{Oct 2021}
+            \vspace{-25pt}
+    \resumeProjectHeading
+            {\textbf{{University of Warsaw – “Linux and Python in Electronic Networks}} \emph{{}}}{Jun 2021}
+
+ \vspace{-5pt}
+
+\resumeSubHeadingListEnd
+\vspace{-20pt}
+%-----------LEADERSHIP-----------
+\section{Teaching Experience} 
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+                   \resumeProjectHeading
+            {\textbf{{Private Tutor – Mathematics \& Physics}} \emph{{}}}{Jun 2023 -- Present}
+            \\[5mm]
+          \resumeItemListStart
+            \resumeItem{Provided one-on-one tutoring to high school and university students in \textbf{mathematics and physics}}
+            \resumeItem{Developed \textbf{personalized learning plans} and exercises to \textbf{improve understanding of complex topics}}
+            \resumeItem{Assisted students in preparing for exams, helping to \textbf{improve their confidence} and grades}
+          \resumeItemListEnd
+          \resumeSubHeadingListEnd
+ \vspace{-12pt}
+  %-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{   
+     \textbf{Languages}{: Python, SQL, HTML5, CSS, JavaScript, C, C++, Bash} \\[1mm]
+     \textbf{Operating Systems}{: GNU/Linux, Windows} \\[1mm]
+     \textbf{Developer Tools}{: Git} \\[1mm]
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+ \vspace{3pt}
+\vspace{10pt}
+
+\vspace{-15pt}
+
+
+
+\end{document}
