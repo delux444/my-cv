@@ -1,4 +1,4 @@
-\documentclass[letterpaper,11pt]{article}
+\documentclass[a4paper,11pt]{article}
 
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
@@ -51,12 +51,6 @@
   }
 }
 
-\newcommand{\classesList}[4]{
-    \item\small{
-        {#1 #2 #3 #4 \vspace{-2pt}}
-  }
-}
-
 \newcommand{\resumeSubheading}[4]{
   \vspace{-2pt}\item
     \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
@@ -65,9 +59,10 @@
     \end{tabular*}\vspace{-7pt}
 }
 
+% Second role at the same company (title + dates, aligned with \resumeSubheading)
 \newcommand{\resumeSubSubheading}[2]{
-    \item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
       \textit{\small#1} & \textit{\small #2} \\
     \end{tabular*}\vspace{-7pt}
 }
@@ -79,14 +74,12 @@
     \end{tabular*}\vspace{-7pt}
 }
 
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
-
 \renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}\vspace{0pt}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=1pt, parsep=0pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 
@@ -97,42 +90,58 @@
 \begin{center}
     {\Large \scshape Karol Bieżuński} \\[2mm]
     \footnotesize \raisebox{-0.1\height}
-    \faPhone\ \underline{+48 607-641-608} ~ 
-    {\faEnvelope\  \underline{karol.biezunski20@gmail.com}} ~ 
-    {\faLinkedin\ \underline{\href{https://www.linkedin.com/in/karol-bieżuński-7a92413b5/}{linkedin.com/in/karol-biezunski}}  ~
-    {\faGithub\ \underline{\href{https://github.com/delux444}{github.com/delux444}} ~
+    \faPhone\ \underline{+48 607-641-608} ~
+    {\faEnvelope\  \underline{karol.biezunski20@gmail.com}} ~
+    {\faLinkedin\ \underline{\href{https://www.linkedin.com/in/karol-bieżuński-7a92413b5/}{linkedin.com/in/karol-biezunski}}} ~
+    {\faGithub\ \underline{\href{https://github.com/delux444}{github.com/delux444}}}
     \vspace{-8pt}
 \end{center}
 
- %-----------EDUCATION-----------
-\section{Education} \\[1mm]
+%-----------SUMMARY-----------
+\section{Summary}
+\small{CS student and Junior Data Scientist at Energopomiar, building ML models for heat demand forecasting. Experienced \\ in Python,
+scikit-learn and edge AI; thesis on \textbf{Hestia}, a fully local LLM voice assistant with custom ESP32-S3 hardware.}
+\vspace{-4pt}
+
+%-----------EDUCATION-----------
+\section{Education}
   \resumeSubHeadingListStart
     \resumeSubheading
-      {Silesian University of Technology}{Expected Graduation: February 2027}
-      {Bachelor of Engineering in Computer Science | Minor Mobile and Industrial CS
-      }{Gliwice}
+      {Silesian University of Technology}{Oct 2023 -- Feb 2027 (expected)}
+      {Bachelor of Engineering in Computer Science | Minor: Mobile and Industrial CS}{Gliwice}
   \resumeSubHeadingListEnd
     \resumeItemListStart
-        \resumeItem {Courses: Software Engineering Practice, Biologically Inspired AI Methods, Operating Systems, Computer Architecture, Embedded and Microprocessor Systems, Databases and Enterprise Applications, Algorithms and Data Structures}
+        \resumeItem{\textbf{Thesis:} \emph{Implementation of a Local Voice Assistant Using LLM} (project \textbf{Hestia})}
+        \resumeItem{Courses: Data Science, Biologically Inspired AI Methods, Embedded Systems, Computer Architecture}
     \resumeItemListEnd
     \vspace{-12pt}
-%-----------Experience---------------
+
+%-----------EXPERIENCE-----------
 \section{Work Experience}
     \resumeSubHeadingListStart
-                \resumeSubheading{Elanders Polska Sp. z o.o}{Aug 2024 -- Sep 2024}{Production Worker}{Płońsk} 
+            \resumeSubheading{Energopomiar Sp. z o.o.}{Sep 2026 -- Present}{Junior Data Scientist}{Gliwice}
                 \resumeItemListStart
-                    \resumeItem{Assisted in daily production tasks to meet scheduled orders}
-                    \resumeItem{Prepared materials and monitored equipment to \textbf{ensure smooth workflow}}
-                    \resumeItem{Maintained a \textbf{clean and safe work environment} according to company standards}
-                    \resumeItem{Collaborated with team members to complete production tasks efficiently}
-                    \resumeItemListEnd
-            \resumeSubheading{McDonald’s\textsuperscript{\textregistered} KH Group Sp. z o.o}{Jun 2023 -- Aug 2023}{Crew Member}{Płońsk} 
+                    \resumeItem{Develop \textbf{machine learning models} forecasting \textbf{heat demand of a district heating network}}
+                    \resumeItem{Process historical data, then train and evaluate forecasting models in \textbf{Python} and \textbf{scikit-learn}}
+                \resumeItemListEnd
+            \resumeSubSubheading{Machine Learning Intern}{Jul 2026 -- Aug 2026}
                 \resumeItemListStart
-                    \resumeItem{Provided \textbf{friendly and efficient} customer service, handling orders and payments in a fast-paced environment}
-                    \resumeItem{Assisted in food preparation, \textbf{ensuring quality and hygiene standards} were met}
-                    \resumeItem{\textbf{Maintained cleanliness} of the restaurant and workstations according to company policies}
-                    \resumeItem{Collaborated with team members to \textbf{meet service goals} and \textbf{support smooth daily operations}}
-                    \resumeItemListEnd
+                    \resumeItem{Engineered an \textbf{ML model} for \textbf{energy price prediction} in \textbf{Python} and \textbf{scikit-learn}, comparing models}
+                \resumeItemListEnd
+    \resumeSubHeadingListEnd
+    \vspace{-12pt}
+
+%-----------OTHER EXPERIENCE-----------
+\section{Other Experience}
+    \resumeSubHeadingListStart
+            \resumeSubheading{Elanders Polska Sp. z o.o.}{Aug 2024 -- Sep 2024}{Production Worker}{Płońsk}
+                \resumeItemListStart
+                    \resumeItem{Operated and monitored production equipment and prepared materials to meet scheduled orders}
+                \resumeItemListEnd
+            \resumeSubheading{McDonald’s\textsuperscript{\textregistered} KH Group Sp. z o.o.}{Jun 2023 -- Aug 2023}{Crew Member}{Płońsk}
+                \resumeItemListStart
+                    \resumeItem{Served customers and prepared food in a fast-paced environment, meeting quality and hygiene standards}
+                \resumeItemListEnd
     \resumeSubHeadingListEnd
     \vspace{-12pt}
 
@@ -140,116 +149,62 @@
 \section{Extracurricular Activity}
     \resumeSubHeadingListStart
         \resumeSubheading
-          {High Flyers Academic Science Club}{Apr 2026 -- Present}
-          {Active Member -- UAV Research and Development}{Gliwice}
+          {High Flyers Academic Science Club}{Apr 2026 -- Nov 2026}
+          {UAV Research and Development}{Gliwice}
           \resumeItemListStart
-            \resumeItem{Contributed to the \textbf{Droneball} project (\emph{\href{https://github.com/High-Flyers/Droneball}{Source Code}}), focusing on designing and developing programmable indoor drones tailored for educational purposes.}
-            \resumeItem{Implemented a block-based visual programming environment utilizing \textbf{Google Blockly}, allowing kids to control drones using code-block logic similarly to Scratch.}
-            \resumeItem{Developed backend integration scripts using \textbf{Python} to translate visual blocks into executable automated flight commands and trajectories.}
+            \resumeItem{Developed programmable indoor drones for education in the \textbf{Droneball} project (\emph{\href{https://github.com/High-Flyers/Droneball}{Source Code}})}
+            \resumeItem{Implemented a Scratch-like \textbf{Google Blockly} editor with \textbf{Python} block-to-flight-command scripts}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
     \vspace{-12pt}
 
 %-----------PROJECTS-----------
-\section{Projects} 
+\section{Projects}
     \vspace{-5pt}
     \resumeSubHeadingListStart
     \resumeProjectHeading
-            {\textbf{{Local Voice Assistant}} $|$ \emph{{}\href{https://github.com/delux444}{Source Code}}}{Python $|$ MQTT $|$ Ollama $|$ Raspberry Pi $|$ Whisper $|$ Docker $|$ Rhasspy}
-            \\[5mm]
+            {\textbf{{Hestia: Local Voice Assistant}} $|$ \emph{Engineering Thesis}}{Python $|$ llama.cpp $|$ whisper.cpp $|$ MQTT $|$ ESP32-S3}
             \resumeItemListStart
-                \resumeItem{Designed and implemented a fully offline, Alexa-like voice assistant utilizing \textbf{wake-word detection} for real-time ambient listening}
-                \resumeItem{Developed an intent recognition pipeline that dispatches structured commands via \textbf{MQTT} to a local automation server for hardware control (e.g., smart lighting)}
-                \resumeItem{Integrated a dynamic fallback mechanism utilizing a \textbf{local LLM (via Ollama)} to handle unmapped semantic intents and general knowledge queries directly on edge hardware}
+                \resumeItem{Engineered a fully offline, Alexa-like assistant with \textbf{local processing} and \textbf{wake-word detection}}
+                \resumeItem{Designed a \textbf{custom PCB} in KiCad based on \textbf{Seeed XIAO ESP32-S3}, used as satellite microphone/speaker units distributed across rooms}
+                \resumeItem{Implemented intent recognition over \textbf{MQTT} with a \textbf{local LLM (llama.cpp)} fallback}
             \resumeItemListEnd
-    \vspace{-20pt}
+    \vspace{-9pt}
     \resumeProjectHeading
-            {\textbf{{TerraEye: Interactive Geospatial Analysis Platform}} $|$ \emph{{}\href{https://huggingface.co/spaces/ibm-esa-geospatial/challenge/discussions/19}{Source Code} $|$ \href{https://mc.manuscriptcentral.com/grsl} {Article}}}{Python $|$ PyTorch $|$ Hugging Face}
-            \\[5mm]
+            {\textbf{{TerraEye: Interactive Geospatial Analysis Platform}} $|$ \emph{{}\href{https://huggingface.co/spaces/ibm-esa-geospatial/challenge/discussions/19}{Source Code}}}{Python $|$ PyTorch $|$ Hugging Face}
             \resumeItemListStart
-                \resumeItem{Contributed in creation of an interactive online platform utilizing \textbf{TerraMind Foundation Models} to automate land-cover segmentation from \textbf{Sentinel-2 multispectral images}}
-                \resumeItem{Enhanced segmentation mask accuracy through sequential post-processing pipelines using thresholded \textbf{spectral & vegetation indices}}
-                \resumeItem{Provided a comparative framework to analyze consistency between compressed and large AI models, aiding optimization for \textbf{hardware-constrained edge devices}}
+                \resumeItem{Co-developed a platform applying \textbf{TerraMind} foundation models for land-cover segmentation of \textbf{Sentinel-2} images}
+                \resumeItem{Improved masks via \textbf{spectral \& vegetation indices}; compared compressed vs. large models for edge devices}
             \resumeItemListEnd
-    \vspace{-20pt}
-    \pagebreak
+    \vspace{-9pt}
     \resumeProjectHeading
-            {\textbf{{Cloth Simulation}} $|$ \emph{{}\href{https://github.com/delux444/Cloth-Simulation}{Source Code}}}{C++ $|$ Assembly x86 $|$ SFML}
-            \\[5mm]
+            {\textbf{{Cloth Simulation}} $|$ \emph{{}\href{https://github.com/delux444/Cloth-Simulation}{Source Code}}}{C++ $|$ C $|$ x86 Assembly $|$ SFML}
           \resumeItemListStart
-            \resumeItem{Developed 2D cloth simulation using \textbf{Verlet Integration} for realistic \textbf{fabric dynamics}}
-            \resumeItem{Implemented \textbf{multithreading;} compared \textbf{C} and \textbf{x86 Assembly SIMD vectorized instructions} for performance}
-            \resumeItem{Interactive interface to adjust cloth properties and observe real-time responses}
-          \resumeItemListEnd
- \vspace{-20pt}
- \resumeProjectHeading
-            {\textbf{{ESP32 Digital Clock}} $|$ \emph{\href{https://github.com/delux444/Zegar-cyfrowy}{Source Code}}}{C$|$ HTML5 $|$ CSS}
-            \\[5mm]
-          \resumeItemListStart
-            \resumeItem{Developed a \textbf{fully functional digital clock} with \textbf{real-time time display and user interface}}
-            \resumeItem{Implemented features including \textbf{alarm and customizable display}}
-            \resumeItem{Applied \textbf{event-driven programming} and GUI design principles to create an interactive and user-friendly interface}
-            \resumeItem{Structured \textbf{code modularly} for easy maintenance and future feature expansion}
+            \resumeItem{Developed an interactive 2D cloth simulation using \textbf{Verlet integration} for realistic fabric dynamics}
+            \resumeItem{Implemented \textbf{multithreading} and compared C with \textbf{x86 Assembly SIMD} vectorized instructions for performance}
           \resumeItemListEnd
 \resumeSubHeadingListEnd
 \vspace{-12pt}
-%-----------COURSES-----------
+
+%-----------CERTIFICATIONS-----------
 \section{Certifications \& Courses}
-\vspace{-5pt}
-\resumeSubHeadingListStart
-    \resumeProjectHeading
-            {\textbf{{Securitum - IPv6 security}} \emph{{}}}{May 2026}
-            \vspace{-25pt}
-    \resumeProjectHeading
-            {\textbf{{Expert Cybersecurity Training Center – Linux System Security}} \emph{{}}}{Jan 2025}
-            \vspace{-25pt}
-    \resumeProjectHeading
-            {\textbf{{Expert Cybersecurity Training Center – Windows System Security}} \emph{{}}}{Dec 2024}
-            \vspace{-25pt}
-    \resumeProjectHeading
-            {\textbf{{Expert Cybersecurity Training Center – Security Academy}} \emph{{}}}{Nov 2024}
-            \vspace{-25pt}
-    \resumeProjectHeading
-            {\textbf{{Hexarcana \& Securitum – Files Through Hacker’s Eyes}} \emph{{}}}{Aug 2024}
-            \vspace{-25pt}
-    \resumeProjectHeading
-            {\textbf{{Securitum – Secrets of (In)Security of TPM}} \emph{{}}}{Aug 2024}
-            \vspace{-25pt}
-    \resumeProjectHeading
-            {\textbf{{Warsaw University of Technology – “Coding Master”}} \emph{{}}}{Oct 2021}
-            \vspace{-25pt}
-    \resumeProjectHeading
-            {\textbf{{University of Warsaw – “Linux and Python in Electronic Networks}} \emph{{}}}{Jun 2021}
+  \resumeItemListStart
+    \resumeItem{\textbf{Securitum:} IPv6 Security (May 2026), TPM Security (Aug 2024), Files Through Hacker’s Eyes (Aug 2024)}
+    \resumeItem{\textbf{Expert Cybersecurity Training Center:} Linux Sec. (Jan 2025), Windows Sec. (Dec 2024), Security Academy (Nov 2024)}
+    \resumeItem{\textbf{Warsaw Univ. of Technology:} Coding Master (Oct 2021); \textbf{Univ. of Warsaw:} Linux and Python (Jun 2021)}
+  \resumeItemListEnd
+  \vspace{-8pt}
 
- \vspace{-5pt}
-
-\resumeSubHeadingListEnd
-\vspace{-15pt}
-%-----------LEADERSHIP-----------
-\section{Teaching Experience} 
-    \vspace{-5pt}
-    \resumeSubHeadingListStart
-                   \resumeProjectHeading
-            {\textbf{{Private Tutor – Mathematics \& Physics}} \emph{{}}}{Jun 2023 -- Present}
-            \\[5mm]
-          \resumeItemListStart
-            \resumeItem{Provided one-on-one tutoring to high school and university students in \textbf{mathematics and physics}}
-            \resumeItem{Developed \textbf{personalized learning plans} and exercises to \textbf{improve understanding of complex topics}}
-            \resumeItem{Assisted students in preparing for exams, helping to \textbf{improve their confidence} and grades}
-          \resumeItemListEnd
-          \resumeSubHeadingListEnd
- \vspace{-12pt}
 %-----------PROGRAMMING SKILLS-----------
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
-    \small{\item{    
-     \textbf{Languages}{: Python, SQL, C, C++, x86 Assembly, Bash, JavaScript, HTML5, CSS} \\[1mm]
-     \textbf{Libraries \& Frameworks}{: SFML, Google Blockly} \\[1mm]
-     \textbf{Developer Tools \& Protocols}{: Git, Docker, MQTT, Ollama, Whisper} \\[1mm]
-     \textbf{Operating Systems}{: GNU/Linux (System-level Configuration \& Debugging), Windows} \\[1mm]
+    \small{\item{
+     \textbf{Languages}{: Python, SQL, C, C++, x86 Assembly, Bash, HTML5, CSS} \\[1mm]
+     \textbf{Machine Learning}{: scikit-learn, PyTorch, Hugging Face, time-series forecasting} \\[1mm]
+     \textbf{Tools \& Frameworks}{: Git, Docker, MQTT, llama.cpp, whisper.cpp, SFML, Google Blockly} \\[1mm]
+     \textbf{Hardware \& OS}{: ESP32 / XIAO ESP32-S3, KiCad (PCB design), GNU/Linux, Windows}
     }}
  \end{itemize}
  \vspace{-16pt}
 
 \end{document}
-
